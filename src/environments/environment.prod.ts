@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  printProxyBase: 'http://localhost:3100'
 };

@@ -1,0 +1,9 @@
+.label {
+  border: 1px dashed var(--ion-color-medium, #999);
+  border-radius: 6px;
+  background: white;
+}
+.qr {
+  display: flex;
+  justify-content: flex-start;
+}

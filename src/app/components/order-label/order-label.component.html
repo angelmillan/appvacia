@@ -1,0 +1,7 @@
+<div #printArea class="label">
+  <h2>Pedido: {{ orderId }}</h2>
+  <div class="meta">Cliente: {{ customerName }}</div>
+  <div class="qr">
+    <qrcode [qrdata]="orderId" [width]="160" [elementType]="'svg'" [errorCorrectionLevel]="'M'" [allowEmptyString]="true"></qrcode>
+  </div>
+</div>
